@@ -48,15 +48,15 @@
 
 | Signal | Current | All time |
 |---|---:|---:|
-| GitHub stars | 564 | n/a |
-| GitHub forks | 108 | n/a |
-| Installer/server downloads | 4,815 | 4,815 |
-| Download delta | +330 | n/a |
-| npm downloads | 144 (last week) | 11,439 |
+| GitHub stars | 565 | n/a |
+| GitHub forks | 110 | n/a |
+| Installer/server downloads | 5,475 | 5,475 |
+| Download delta | +118 | n/a |
+| npm downloads | 653 (last week) | 11,951 |
 | GitHub views, last 14-ish days | unavailable | n/a |
 | GitHub clones, last 14-ish days | unavailable | n/a |
 
-Generated 2026-12-05T12:05:38.061Z. These are public GitHub/npm adoption signals, not active-user or in-app telemetry numbers. All-time values are shown only where the source API provides lifetime coverage. [Full report](docs/public-adoption-stats.md).
+Generated 2026-12-06T12:01:36.178Z. These are public GitHub/npm adoption signals, not active-user or in-app telemetry numbers. All-time values are shown only where the source API provides lifetime coverage. [Full report](docs/public-adoption-stats.md).
 <!-- COWORK_PUBLIC_ADOPTION_STATS_END -->
 
 <p align="center">
